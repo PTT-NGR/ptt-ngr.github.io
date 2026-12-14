@@ -1,10 +1,20 @@
 {
   "items": [
     {
+      "id": "2026-12-14",
+      "date": "2026-12-14",
+      "headline": "ราคาพลังงานโลก วันที่ 14 ธ.ค. 2569",
+      "image": "assets/content/Energy-14-12-26.png",
+      "link": "",
+      "paragraphs": [
+        ""
+      ]
+    },
+{
       "id": "2026-12-08",
       "date": "2026-12-08",
       "headline": "ราคาพลังงานโลก วันที่ 8 ธ.ค. 2569",
-      "image": "assets/content/Energy-08-12-26.png",
+      "image": "assets/content/Energy-08-1-26.png",
       "link": "",
       "paragraphs": [
         ""
